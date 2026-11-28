@@ -1,6 +1,6 @@
 ifeq ($(OS), Windows_NT)
 	TARGET = main.exe
-	RUN = $(Target)
+	RUN = $(TARGET)
 	RM = del /Q
 else
 	TARGET = main
