@@ -115,12 +115,5 @@ inline Value cross_entropy_loss(const std::vector<Value> &a, size_t index) {
 //                            Convolution
 // -------------------------------------------------------------------------------
 
-inline std::vector<Value> conv2d(const std::vector<Value> &in, size_t channel,
-                                 size_t height, size_t width,
-                                 const std::vector<Value> &w,
-                                 const std::vector<Value> &b,size_t OC,
-                                 size_t K) {
-  
-}
 
 } // namespace AD
